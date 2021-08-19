@@ -8,7 +8,7 @@
 ![screengrab 3](https://user-images.githubusercontent.com/83396215/129989042-b9728ca3-c516-4a46-ab65-9229fe344326.GIF)
 1. Copy the code and paste it where you want to insert the image - wiki page in this case.
 1. Discard the issue once you have the code.
-1. If you want to adjust the image size, apply the following html tag to your image:  
+1. If you want to adjust the image size, apply the following HTML tag to your image:  
 ```html
 <img src="your image url" alt="your alt text" width="600" height="250">
 ```
