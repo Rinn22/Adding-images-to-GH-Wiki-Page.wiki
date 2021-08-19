@@ -1,6 +1,6 @@
 # How to add images in GitHub's wiki page if you don't want to store the images in your repository?
 
-**You can do this simple yet effective trick.** 
+**Follow this simple trick.** 
 
 1. Go to any repo and create a new issue.
 1. Drag and drop your image (the one you want to add) into the text box.
