@@ -1,0 +1,13 @@
+# How to add images in GitHub's wiki page if you don't want to store the images in your repository?
+
+**You can do this simple yet effective trick.** 
+
+1. Go to any repo and create a new issue.
+1. Drag and drop your image into the text box.
+1. It will convert the image to code.
+![screengrab 3](https://user-images.githubusercontent.com/83396215/129989042-b9728ca3-c516-4a46-ab65-9229fe344326.GIF)
+1. Copy the code and paste it where you want to insert the image - wiki page in this case.
+1. Discard the issue once you've got the code.
+1. If you want to adjust the image size, apply the following html tag to your image:  
+\<img src="your image url" alt="your alt text" width="600" height="250">
+<img src="https://user-images.githubusercontent.com/83396215/129989042-b9728ca3-c516-4a46-ab65-9229fe344326.GIF" alt="Girl in a jacket" width="600" height="250">
