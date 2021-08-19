@@ -13,4 +13,4 @@
 <img src="your image url" alt="your alt text" width="600" height="250">
 ```
   * You can get the url from the **code**. 
-<img src="https://user-images.githubusercontent.com/83396215/129989042-b9728ca3-c516-4a46-ab65-9229fe344326.GIF" alt="Girl in a jacket" width="600" height="250">
+<img src="https://user-images.githubusercontent.com/83396215/129989042-b9728ca3-c516-4a46-ab65-9229fe344326.GIF" alt="screengrab 3" width="600" height="250">
